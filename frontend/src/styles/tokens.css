@@ -1,0 +1,58 @@
+:root {
+  --bg-page: #f2f0e9;
+  --bg-surface: #fffefa;
+  --bg-subtle: #e9e6dd;
+  --bg-sidebar: #18313a;
+
+  --text-primary: #20343a;
+  --text-secondary: #52666a;
+  --text-muted: #78868a;
+  --text-inverse: #fffefa;
+
+  --brand-primary: #bb4f36;
+  --brand-primary-hover: #963b28;
+  --brand-accent: #317365;
+
+  --border-color: #d9d7ce;
+  --border-strong: #aaa99f;
+
+  --status-submitted-bg: #e1edf0;
+  --status-submitted-fg: #285c68;
+  --status-review-bg: #f3ead2;
+  --status-review-fg: #88651e;
+  --status-assigned-bg: #e9e3f0;
+  --status-assigned-fg: #624b79;
+  --status-progress-bg: #e1e9f0;
+  --status-progress-fg: #3d5e79;
+  --status-hold-bg: #f5e7db;
+  --status-hold-fg: #9a542c;
+  --status-completed-bg: #e2eee6;
+  --status-completed-fg: #3d6a4e;
+  --status-rejected-bg: #f2e1de;
+  --status-rejected-fg: #963b35;
+
+  --priority-low-bg: #ecebe5;
+  --priority-low-fg: #606963;
+  --priority-medium-bg: #e1edf0;
+  --priority-medium-fg: #285c68;
+  --priority-high-bg: #f5e7db;
+  --priority-high-fg: #9a542c;
+  --priority-urgent-bg: #f2e1de;
+  --priority-urgent-fg: #963b35;
+
+  --danger: #963b35;
+  --danger-bg: #f8eeec;
+  --success: #3d6a4e;
+  --success-bg: #edf4ef;
+
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 7px;
+
+  --shadow-sm: 0 1px 2px rgba(32, 52, 58, 0.05);
+  --shadow-md: 0 14px 36px rgba(22, 40, 44, 0.16);
+
+  --font-sans: 'Aptos', 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Iowan Old Style', 'Baskerville', 'Palatino Linotype', Georgia, serif;
+  --font-mono: 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+}
